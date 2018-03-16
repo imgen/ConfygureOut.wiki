@@ -1,1 +1,9 @@
 Welcome to the ConfygureOut wiki! Let's div in!
+
+## Table of contents
+
+[The general idea](https://github.com/imgen/ConfygureOut/wiki/The-general-idea)
+
+[Basic concepts](https://github.com/imgen/ConfygureOut/wiki/Basic-concepts)
+
+[A tale of two modes](https://github.com/imgen/ConfygureOut/wiki/A-tale-of-two-modes)
