@@ -22,4 +22,5 @@ There are 4 ways to configure a property to be associated with a certain configu
 4. Use `NonConfigurableAttribute` to ignore a property
 
 >`[NonConfigurable]`
+
 >`public string NotConfig { get; set; }`
