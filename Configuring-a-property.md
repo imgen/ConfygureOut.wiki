@@ -10,7 +10,7 @@ This will use the default configuration source. Default configuration source by 
 
 >`public string BaseUrl => PullConfigurationValueFromSource<string>( defaultValue: "http://localhost" )`
 
-For this to work, the default configuration source must support `HotLoad` which basically means no need to do a lengthy loading process before getting the configuration values. 
+For this to work, the default configuration source must support `HotLoad` which basically means no need to do a lengthy loading process before getting the configuration values, such as environment variables, etc.
 
 3. Use `ConfigurationSourceAttribute` and auto property. Just like below
 
@@ -26,7 +26,7 @@ For this to work, the default configuration source must support `HotLoad` which 
 
 >`public string DbConnectionString => PullConfigurationValueFromSource<string>()`
 
-> For this to work, the specified `Configuration Source` must support `HotLoad` which basically means no need to do a lengthy loading process before getting the configuration values. 
+> For this to work, the specified `Configuration Source` must support `HotLoad` which basically means no need to do a lengthy loading process before getting the configuration values, such as environment variables, etc.
 
 5. Use `NonConfigurableAttribute` to ignore a property
 
