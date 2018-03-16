@@ -10,7 +10,7 @@ There are 2 ways to configure a property to be associated with a certain configu
 
 >`Key` and `IsSensitive` are optional. By default, `Key` is the same as the property name. `IsSensitive` defaults to `false`.
 
-3. Use `ConfigurationSourceAttribute` pull mode, hot load. Just like below
+3. Use `ConfigurationSourceAttribute`, pull mode and hot load. Just like below
 
 >`[ConfigurationSource("EnvironmentVariable",
             "DB_CONNECTION_STRING", IsSensitive = true)]`
