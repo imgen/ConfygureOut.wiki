@@ -7,3 +7,5 @@ Welcome to the ConfygureOut wiki! Let's div in!
 [Basic concepts](https://github.com/imgen/ConfygureOut/wiki/Basic-concepts)
 
 [A tale of two modes](https://github.com/imgen/ConfygureOut/wiki/A-tale-of-two-modes)
+
+[Configuring a property](https://github.com/imgen/ConfygureOut/wiki/Configuring-a-property)
