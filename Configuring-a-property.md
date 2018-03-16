@@ -12,8 +12,7 @@ There are 4 ways to configure a property to be associated with a certain configu
 
 3. Use `ConfigurationSourceAttribute`, pull mode and hot load. Just like below
 
->`[ConfigurationSource("EnvironmentVariable",
-            "DB_CONNECTION_STRING", IsSensitive = true)]`
+>`[ConfigurationSource("EnvironmentVariable", Key = "DB_CONNECTION_STRING", IsSensitive = true)]`
 
 >`public string DbConnectionString => PullConfigurationValueFromSource<string>()`
 
