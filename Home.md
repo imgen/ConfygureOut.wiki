@@ -9,3 +9,9 @@ Welcome to the ConfygureOut wiki! Let's div in!
 [A tale of two modes](https://github.com/imgen/ConfygureOut/wiki/A-tale-of-two-modes)
 
 [Configuring a property](https://github.com/imgen/ConfygureOut/wiki/Configuring-a-property)
+
+[HotLoad feature](https://github.com/imgen/ConfygureOut/wiki/HotLoad-feature)
+
+[AutoPushOnChange feature](https://github.com/imgen/ConfygureOut/wiki/AutoPushOnChange-feature)
+
+[Auto refresh configurations](https://github.com/imgen/ConfygureOut/wiki/Auto-refresh-configurations)
