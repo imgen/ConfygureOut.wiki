@@ -1,0 +1,1 @@
+You might ask, what's HotLoad? It is a feature of Configuration Source that allows the Configuration Target to load configuration values on demand without lengthy loading process.
