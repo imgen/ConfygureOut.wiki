@@ -1,0 +1,1 @@
+What is AutoPushOnChange then? It means that the said Configuration Source can automatically detect new changes and push new configuration values onto Configuration Target. You can find such a configuration source in [ConfigR source](https://github.com/imgen/ConfygureOut/tree/master/src/ConfygureOut.Sources.ConfigRSource)
