@@ -8,7 +8,7 @@ There are 2 ways to configure a property to be associated with a certain configu
 
 >`public string ApiUrl { get; set; }`
 
->`Key` and `IsSensitive` are optional. By default, `Key` is the same as the property name. `IsSensitive` defaults to `false`.
+>`Key` and `IsSensitive` are optional. By default, `Key` is the same as the property name. `IsSensitive` defaults to `false`. If `IsSensitive` is true, meaning this configuration should not be exposed.
 
 3. Use `ConfigurationSourceAttribute`, pull mode and hot load. Just like below
 
