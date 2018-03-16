@@ -4,13 +4,13 @@ There are 5 ways to configure a property to be associated with a certain configu
 
 >`public string BaseUrl { get; set; }`
 
-This will use the default configuration source. Default configuration source by default is the first registered configuration source. You can explicitly configure it by passing a `defaultSourceName` parameter to `BaseConfiguration` constructor ` or set `DefaultSourceName` property.
+* This will use the default configuration source. Default configuration source by default is the first registered configuration source. You can explicitly configure it by passing a `defaultSourceName` parameter to `BaseConfiguration` constructor ` or set `DefaultSourceName` property.
 
 2. No configuration with pull mode and [HotLoad](https://github.com/imgen/ConfygureOut/wiki/HotLoad-feature). Like below
 
 >`public string BaseUrl => PullConfigurationValueFromSource<string>( defaultValue: "http://localhost" )`
 
-For this to work, the default configuration source must support [HotLoad](https://github.com/imgen/ConfygureOut/wiki/HotLoad-feature).
+* For this to work, the default configuration source must support [HotLoad](https://github.com/imgen/ConfygureOut/wiki/HotLoad-feature).
 
 3. Use `ConfigurationSourceAttribute` and auto property. Just like below
 
@@ -18,7 +18,7 @@ For this to work, the default configuration source must support [HotLoad](https:
 
 >`public string ApiUrl { get; set; }`
 
->`Key` and `IsSensitive` are optional. By default, `Key` is the same as the property name. `IsSensitive` defaults to `false`. If `IsSensitive` is true, meaning this configuration should not be exposed. This also requires the property to be writable, meaning having a property setter. 
+* `Key` and `IsSensitive` are optional. By default, `Key` is the same as the property name. `IsSensitive` defaults to `false`. If `IsSensitive` is true, meaning this configuration should not be exposed. This also requires the property to be writable, meaning having a property setter. 
 
 4. Use `ConfigurationSourceAttribute`, pull mode and [HotLoad]([HotLoad](https://github.com/imgen/ConfygureOut/wiki/HotLoad-feature)). Just like below
 
@@ -26,7 +26,7 @@ For this to work, the default configuration source must support [HotLoad](https:
 
 >`public string DbConnectionString => PullConfigurationValueFromSource<string>()`
 
-> For this to work, the specified `Configuration Source` must support [HotLoad]([HotLoad](https://github.com/imgen/ConfygureOut/wiki/HotLoad-feature).
+* For this to work, the specified `Configuration Source` must support [HotLoad]([HotLoad](https://github.com/imgen/ConfygureOut/wiki/HotLoad-feature).
 
 5. Use `NonConfigurableAttribute` to ignore a property
 
