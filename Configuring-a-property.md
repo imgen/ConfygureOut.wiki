@@ -8,7 +8,7 @@ There are 5 ways to configure a property to be associated with a certain configu
 
 2. No configuration with pull mode and [HotLoad](https://github.com/imgen/ConfygureOut/wiki/HotLoad-feature). Like below
 
->`public string BaseUrl => PullConfigurationValueFromSource<string>( defaultValue: "http://localhost" )`
+>`public string BaseUrl => PullConfigurationValueFromSourceWithDefault<string>("http://localhost")`
 
 * For this to work, the default configuration source must support [HotLoad](https://github.com/imgen/ConfygureOut/wiki/HotLoad-feature).
 
