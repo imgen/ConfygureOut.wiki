@@ -17,3 +17,5 @@ Welcome to the ConfygureOut wiki! Let's div in!
 [Auto refresh configurations](https://github.com/imgen/ConfygureOut/wiki/Auto-refresh-configurations)
 
 [Example Usage](https://github.com/imgen/ConfygureOut/wiki/Example-usage)
+
+[Implementing a configuration source](https://github.com/imgen/ConfygureOut/wiki/Implementing-a-configuration-source)
