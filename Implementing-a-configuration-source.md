@@ -22,7 +22,7 @@ There are two things to do to implement a configuration source.
     ```
     A full example can be found at [ConfigRUseExtension.cs](https://github.com/imgen/ConfygureOut/blob/master/src/ConfygureOut.Sources.ConfigRSource/ConfigRUseExtension.cs)
 
-After doing this, a configuration class that inherits from `BaseConfiguration` can configure sources like below
+After doing these two things, a configuration class that inherits from `BaseConfiguration` can configure sources like below
 
     ```
     public class Configuration: BaseConfiguration
