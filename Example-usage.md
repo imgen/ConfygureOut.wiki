@@ -1,0 +1,1 @@
+Please refer to [Program.cs in ConfygureOut.Example project](https://github.com/imgen/ConfygureOut/blob/master/src/ConfygureOut.Examples/Program.cs) to see a complete example. The general idea is to define a class to inherit from `BaseConfiguration` and in it use extension methods to configure each configuration source. 
