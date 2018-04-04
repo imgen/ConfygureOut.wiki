@@ -15,3 +15,5 @@ Welcome to the ConfygureOut wiki! Let's div in!
 [AutoPushOnChange feature](https://github.com/imgen/ConfygureOut/wiki/AutoPushOnChange-feature)
 
 [Auto refresh configurations](https://github.com/imgen/ConfygureOut/wiki/Auto-refresh-configurations)
+
+[Example Usage](https://github.com/imgen/ConfygureOut/wiki/Example-usage)
