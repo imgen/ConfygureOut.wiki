@@ -22,11 +22,11 @@ There are 5 ways to configure a property to be associated with a certain configu
 
 4. Use `ConfigurationSourceAttribute`, pull mode and [HotLoad]([HotLoad](https://github.com/imgen/ConfygureOut/wiki/HotLoad-feature)). Just like below
 
->`[ConfigurationSource("EnvironmentVariable", Key = "DB_CONNECTION_STRING", IsSensitive = true)]`
+>`[ConfigurationSource("EnvironmentVariable", Key = "DB_CONNECTION_STRING")]`
 
 >`public string DbConnectionString => PullConfigurationValueFromSource<string>()`
 
-* For this to work, the specified `Configuration Source` must support [HotLoad]([HotLoad](https://github.com/imgen/ConfygureOut/wiki/HotLoad-feature).
+* For this to work, the specified `Configuration Source` must support [HotLoad](https://github.com/imgen/ConfygureOut/wiki/HotLoad-feature).
 
 5. Use `NonConfigurableAttribute` to ignore a property
 
