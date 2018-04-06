@@ -14,11 +14,11 @@ There are 5 ways to configure a property to be associated with a certain configu
 
 3. Use `ConfigurationSourceAttribute` and auto property. Just like below
 
->`[ConfigurationSource("ConfigR", Key = "ApiUrl", IsSensitive = false)]`
+>`[ConfigurationSource("ConfigR", Key = "ApiUrl")]`
 
 >`public string ApiUrl { get; set; }`
 
-* `Key` and `IsSensitive` are optional. By default, `Key` is the same as the property name. `IsSensitive` defaults to `false`. If `IsSensitive` is true, meaning this configuration should not be exposed. This also requires the property to be writable, meaning having a property setter. 
+* `Key` parameter is optional. By default, `Key` is the same as the property name. Alternatively, you can use `[ConfigurationKey("SomeKey")]` to specify the `Key`. This way of configuration also requires the property to be writable. 
 
 4. Use `ConfigurationSourceAttribute`, pull mode and [HotLoad]([HotLoad](https://github.com/imgen/ConfygureOut/wiki/HotLoad-feature)). Just like below
 
@@ -33,3 +33,5 @@ There are 5 ways to configure a property to be associated with a certain configu
 >`[NonConfigurable]`
 
 >`public string NotConfig { get; set; }`
+
+At last, you can use `[Sensitive]` attribute to indicate a certain configuration entry has sensitive data and should not be exposed.
