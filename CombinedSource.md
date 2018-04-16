@@ -1,0 +1,1 @@
+There is a special kind of configuration source - `CombinedSource`. This configuration source combines sources with similar characteristics into one single configuration source to make it easy to manage. Please find an example usage at [Program.cs](https://github.com/imgen/ConfygureOut/blob/f7a4576117f59edff618e46359648cd80e72e773/src/ConfygureOut.Examples/Program.cs)
