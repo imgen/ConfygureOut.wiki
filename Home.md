@@ -19,3 +19,5 @@ Welcome to the ConfygureOut wiki! Let's div in!
 [Example Usage](https://github.com/imgen/ConfygureOut/wiki/Example-usage)
 
 [Implementing a configuration source](https://github.com/imgen/ConfygureOut/wiki/Implementing-a-configuration-source)
+
+[CombinedSource](https://github.com/imgen/ConfygureOut/wiki/CombinedSource)
