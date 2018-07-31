@@ -6,11 +6,13 @@ There are 5 ways to configure a property to be associated with a certain configu
 
 * This will use the default configuration source. Default configuration source by default is the first registered configuration source. You can explicitly configure it by passing a `defaultSourceName` parameter to `BaseConfiguration` constructor ` or set `DefaultSourceName` property.
 
-2. No configuration with pull mode and [HotLoad](https://github.com/imgen/ConfygureOut/wiki/HotLoad-feature). Like below
+2. Attribute-less configuration with pull mode and [HotLoad](https://github.com/imgen/ConfygureOut/wiki/HotLoad-feature). Like below
 
 >`public string BaseUrl => PullConfigurationValueFromSourceWithDefault<string>("http://localhost")`
 
 * For this to work, the default configuration source must support [HotLoad](https://github.com/imgen/ConfygureOut/wiki/HotLoad-feature).
+* When the type of the default value is different from the property type, the type of the default value instead of property type will be used to pull the value, like below
+>`public string MaxParameterCount => int.Parse(PullConfigurationValueFromSourceWithDefault<string>("1"))`
 
 3. Use `ConfigurationSourceAttribute` and auto property. Just like below
 
